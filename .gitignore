@@ -1,0 +1,121 @@
+SideScreenPro .gitignore — Rust Cross-Platform
+
+SideScreen
+# OS-specific
+.DS_Store
+Thumbs.db
+
+# Rust/Cargo
+target/
+**/target/
+Cargo.lock
+crates/*/target/
+apps/*/target/
+
+# Build artifacts
+*.exe
+*.dll
+*.so
+*.dylib
+*.app
+*.a
+*.lib
+*.o
+*.obj
+*.bin
+*.class
+*.apk
+*.aab
+*.ipa
+*.xcuserstate
+*.xcworkspace
+*.xcodeproj
+*.xcassets
+*.swp
+*.swo
+*.log
+*.tmp
+*.bak
+*.orig
+*.temp
+*.cache
+
+# Android/Gradle
+apps/android/.gradle/
+apps/android/build/
+apps/android/app/build/
+apps/android/local.properties
+apps/android/.idea/
+apps/android/.externalNativeBuild/
+apps/android/.cxx/
+apps/android/.settings/
+apps/android/.vscode/
+apps/android/captures/
+
+# iOS/Xcode
+apps/ios/build/
+apps/ios/.build/
+apps/ios/DerivedData/
+apps/ios/*.xcuserstate
+apps/ios/*.xcworkspace
+apps/ios/*.xcodeproj
+apps/ios/*.xcassets
+apps/ios/*.DS_Store
+apps/ios/*.swp
+apps/ios/*.swo
+
+# Windows/macOS/Linux
+apps/desktop/build/
+apps/desktop/.build/
+apps/desktop/DerivedData/
+apps/desktop/*.exe
+apps/desktop/*.app
+apps/desktop/*.DS_Store
+
+# Node/Web
+website/node_modules/
+website/.next/
+website/.vercel/
+website/.env
+website/.DS_Store
+
+# Scripts
+scripts/*.log
+scripts/*.tmp
+
+# General
+*.log
+*.tmp
+*.bak
+*.old
+*.orig
+*.swp
+*.swo
+
+# Ignore screenshots and logo assets
+resources/screenshots/
+resources/logo/
+
+# Ignore docs build artifacts
+docs/build/
+
+# Ignore user secrets
+secrets/
+.env
+.env.*
+
+# Ignore VS Code settings
+.vscode/
+
+# Ignore backup files
+*~
+*.bak
+
+# Ignore test outputs
+MacHost/CaptureTest/build/
+MacHost/StreamTest/build/
+
+# Ignore coverage
+coverage/
+
+# End of .gitignore
